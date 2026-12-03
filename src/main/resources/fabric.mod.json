@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "cutsceneia",
+  "version": "0.1.0",
+  "name": "Cutscene IA",
+  "description": "Uma 'IA' invade o jogo com cutscenes aleatorias.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.exemplo.cutsceneia.CutsceneMod"] },
+  "depends": { "fabricloader": ">=0.14.0", "fabric": "*", "minecraft": "1.16.5" }
+}
